@@ -19,7 +19,7 @@ Tested with Monifactory (AE2 15.4.10-cosmolite.36, Mouse Tweaks 2.25.1, Forge 47
 
 ## Known limits
 
-Items only, not fluids or chemicals. Only tested in singleplayer.
+Items only, not fluids or chemicals. Tested in singleplayer and multiplayer.
 
 ## Source
 
