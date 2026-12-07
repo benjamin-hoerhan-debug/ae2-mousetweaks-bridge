@@ -15,11 +15,11 @@ Respects the Mouse Tweaks wheel settings (enabled, item scaling, direction). It 
 
 Drop `ae2mtbridge-forge-1.20.1-1.3.0.jar` into your `mods` folder. Needs Forge 1.20.1, Mouse Tweaks and AE2. Client side only.
 
-Tested with Monifactory (AE2 15.4.10-cosmolite.36, Mouse Tweaks 2.25.1, Forge 47.4.28).
+Tested in singleplayer and multiplayer with Monifactory (AE2 15.4.10-cosmolite.36, Mouse Tweaks 2.25.1, Forge 47.4.28).
 
 ## Known limits
 
-Items only, not fluids or chemicals. Tested in singleplayer and multiplayer.
+Items only, not fluids or chemicals.
 
 ## Source
 
