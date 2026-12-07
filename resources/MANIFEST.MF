@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+MixinConfigs: ae2mtbridge.mixins.json
+Implementation-Title: ae2mtbridge
+Implementation-Version: 1.3.0
